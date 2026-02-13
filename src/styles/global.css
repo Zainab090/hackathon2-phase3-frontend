@@ -1,0 +1,17 @@
+:root {
+  --card: #0b1220;
+  --border: #1e293b;
+  --muted: #94a3b8;
+}
+
+.card {
+  @apply bg-neutral-900 border border-neutral-800 rounded-2xl shadow-2xl;
+}
+
+.card-hover {
+  @apply hover:border-teal-500 transition;
+}
+
+.section-title {
+  @apply text-xs uppercase tracking-[0.3em] text-neutral-500;
+}
